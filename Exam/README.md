@@ -8,7 +8,7 @@
 
 ### Реализация (`exambilet3.py`)
 
-![Реализация](Screens/Kodik.png)
+![Реализация](Screens/Codik.png)
 
 ### Результат работы программы
 
